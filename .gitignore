@@ -11,6 +11,9 @@
 .svn/
 .swiftpm/
 migrate_working_dir/
+GoogleService-Info.plist
+google-services.json
+ios/Runner/GoogleService-Info.plist
 
 # IntelliJ related
 *.iml
